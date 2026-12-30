@@ -119,5 +119,3 @@ My Live Websites:
 - https://threadtechsolutions.com/
 
 
-
-⭐ Thank you for visiting my GitHub profile!
