@@ -35,7 +35,7 @@ A live website project demonstrating practical website development experience.
 
 
 
- 🚀 Academic Projects
+  Academic Projects
 
 #  STEMify – Interactive Learning Adventure for STEM Education
 
